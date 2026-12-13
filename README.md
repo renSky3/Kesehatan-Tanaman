@@ -34,8 +34,8 @@ Fitur utama:
 | Certainty Factor | 61,25% | 0,59 |
 
 ## Cara Menjalankan
-1. Buka `nama_notebook.ipynb` di Google Colab.
-2. Unggah file dataset `nama_dataset.csv`.
+1. Buka `Klasifikasi_Status_Tanaman.ipynb` di Google Colab.
+2. Unggah file dataset `Dataset.csv`.
 3. Pilih **Runtime > Run all**.
 
 Pustaka: pandas, Matplotlib, seaborn, scikit-learn.
